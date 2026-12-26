@@ -1,0 +1,8 @@
+Retention interruption record (Asia/Ho_Chi_Minh, UTC+07:00)
+Earliest previously observed COMPLIANCE expiry: 2026-12-17 10:48:34.326 +07:00.
+Inspection: 2026-12-17 approximately 19:10 +07:00, earliest object version had passed its retain-until date.
+No assertion is made that all objects expired at that same instant. The gap cannot be retroactively removed.
+At inspection, 101 distinct trial results were present; 34 dataset_03 trials were missing.
+Default bucket policy remained COMPLIANCE for 3 days. Default retention does not renew existing versions.
+No renewal has been applied by this record. Any future renewal requires explicit approval and independent verification.
+Trials before and after any renewed protection must be identified by their actual timestamps and retention status.

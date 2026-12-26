@@ -1,0 +1,16 @@
+strategy,scenario,runs,successes,success_rate,mean_t2_accuracy
+full,S0,3,3,1.0,1.0
+full,S1,3,3,1.0,1.0
+full,S2,3,3,1.0,1.0
+full,S3,3,3,1.0,0.9
+full,S4,3,0,0.0,
+incremental,S0,3,3,1.0,1.0
+incremental,S1,3,3,1.0,1.0
+incremental,S2,3,3,1.0,1.0
+incremental,S3,3,3,1.0,0.9
+incremental,S4,3,0,0.0,
+immutable,S0,3,3,1.0,1.0
+immutable,S1,3,3,1.0,1.0
+immutable,S2,3,3,1.0,1.0
+immutable,S3,3,3,1.0,0.9
+immutable,S4,3,3,1.0,1.0

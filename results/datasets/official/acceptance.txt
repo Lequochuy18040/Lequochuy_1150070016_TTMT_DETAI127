@@ -1,0 +1,9 @@
+Official matrix complete: True
+Rows: 135/135
+Duplicate IDs: 0
+Missing IDs: 0
+Unexpected IDs: 0
+Valid retention rows: 135
+Trial IDs match row dimensions: True
+Incidents are metadata simulations. Restore and SHA-256 checks are real. Backup snapshots are shared between repeated restore trials.
+Undefined metrics are omitted; standard deviation requires at least two observations.

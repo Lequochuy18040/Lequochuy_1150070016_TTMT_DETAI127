@@ -1,0 +1,31 @@
+{
+  "purpose": "Independent stage 04-09 demo; no official 135-trial run",
+  "strategies": [
+    "full",
+    "incremental",
+    "immutable"
+  ],
+  "scenarios": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "repeats": 3,
+  "incident_representation": "metadata only; no destructive modification or real repository outage",
+  "sampling_seed_by_repeat": {
+    "1": 128,
+    "2": 129,
+    "3": 130
+  },
+  "logical_minutes": {
+    "T0": 0,
+    "T1": 60,
+    "T2": 90,
+    "incident": 120
+  },
+  "snapshot_catalog": "snapshot_catalog.csv",
+  "trial_count": 45,
+  "metrics_source": "actual restic restore and SHA-256 verification; unavailable when no eligible snapshot"
+}

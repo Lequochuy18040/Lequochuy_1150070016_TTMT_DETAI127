@@ -1,0 +1,569 @@
+[
+  {
+    "trial_id": "full-S0-1",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S0-2",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S0-3",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S1-1",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_3.txt",
+        "report_5.txt",
+        "report_6.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S1-2",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_4.txt",
+        "report_8.txt",
+        "report_9.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S1-3",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_4.txt",
+        "report_6.txt",
+        "report_8.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S2-1",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_3.txt",
+        "report_5.txt",
+        "report_6.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S2-2",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_4.txt",
+        "report_8.txt",
+        "report_9.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S2-3",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_4.txt",
+        "report_6.txt",
+        "report_8.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S3-1",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S3-2",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S3-3",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S4-1",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S4-2",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "full-S4-3",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S0-1",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S0-2",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S0-3",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S1-1",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_3.txt",
+        "report_5.txt",
+        "report_6.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S1-2",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_4.txt",
+        "report_8.txt",
+        "report_9.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S1-3",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_4.txt",
+        "report_6.txt",
+        "report_8.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S2-1",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_3.txt",
+        "report_5.txt",
+        "report_6.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S2-2",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_4.txt",
+        "report_8.txt",
+        "report_9.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S2-3",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_4.txt",
+        "report_6.txt",
+        "report_8.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S3-1",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S3-2",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S3-3",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S4-1",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S4-2",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "incremental-S4-3",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S0-1",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S0-2",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S0-3",
+    "incident": {
+      "scenario": "S0",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S1-1",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_3.txt",
+        "report_5.txt",
+        "report_6.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S1-2",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_4.txt",
+        "report_8.txt",
+        "report_9.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S1-3",
+    "incident": {
+      "scenario": "S1",
+      "simulated_unavailable": [
+        "report_4.txt",
+        "report_6.txt",
+        "report_8.txt"
+      ],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S2-1",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_3.txt",
+        "report_5.txt",
+        "report_6.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S2-2",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_4.txt",
+        "report_8.txt",
+        "report_9.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S2-3",
+    "incident": {
+      "scenario": "S2",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [
+        "report_4.txt",
+        "report_6.txt",
+        "report_8.txt"
+      ],
+      "invalid_snapshot": null,
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S3-1",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S3-2",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S3-3",
+    "incident": {
+      "scenario": "S3",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": "T2",
+      "normal_repository_available": true,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S4-1",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S4-2",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  },
+  {
+    "trial_id": "immutable-S4-3",
+    "incident": {
+      "scenario": "S4",
+      "simulated_unavailable": [],
+      "simulated_corrupt": [],
+      "invalid_snapshot": null,
+      "normal_repository_available": false,
+      "representation": "metadata_only"
+    }
+  }
+]

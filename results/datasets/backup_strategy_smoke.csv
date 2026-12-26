@@ -1,0 +1,10 @@
+version,snapshot_id,elapsed_seconds,new_stored_bytes,source_bytes,strategy,bucket,repository_prefix,s3_version_bytes,s3_object_versions,restore_verified
+T0,efe6ba7b736df00ed4ac849caed4d29fe4862082cb304ea1e92718815d60c7c9,1.7996573999998873,19134,180000,full,lequochuy-dt127-full,stage3-test-248c61bce4/T0,21449,7,True
+T0,e963babdc137486683f2ba250e89d006a02c28d9f59e5403d573af035292fc29,0.7861644000004162,19135,180000,incremental,lequochuy-dt127-incremental,stage3-test-248c61bce4,21438,7,True
+T0,50effb18e9c000b0dbfedda2ba562568d853fdad740b4d9012dae5bdd99dbdd9,1.8970566000007238,19133,180000,immutable,lequochuy-dt127-compliance-test-248c61bce4,stage3-test-248c61bce4,21429,7,True
+T1,11726cbcc6d488f29f732f73fa352001679540273d211702fd62eb18b2b9888d,1.1848779000001741,19162,180040,full,lequochuy-dt127-full,stage3-test-248c61bce4/T1,21468,7,True
+T1,8e3469182097e6b1fe981d013a017ee32b818f668a64e29e5ca940b8258edc59,1.577332099999694,6411,180040,incremental,lequochuy-dt127-incremental,stage3-test-248c61bce4,29526,14,True
+T1,8fb5753c9e659e815e3693c6683d3cef916f532569ec5cce324c1ec1ea9da1ab,2.0000460000001112,6406,180040,immutable,lequochuy-dt127-compliance-test-248c61bce4,stage3-test-248c61bce4,29524,14,True
+T2,ea5d15b57b970f3df44d35032b748d9cd1da1a6d07562112f0aa0764bcf2b2a9,0.9890860000004977,19198,180080,full,lequochuy-dt127-full,stage3-test-248c61bce4/T2,21523,7,True
+T2,fe3b550e06702d14e676afdc60619a488fb969ade695ed301a3ba77c2383f93c,1.2310489000001326,6414,180080,incremental,lequochuy-dt127-incremental,stage3-test-248c61bce4,37617,21,True
+T2,ff9a66cead6d4932d4f7716eeaae1727c42778ef7f02a5d2bcf2eacf2890d159,1.9132543999994596,6412,180080,immutable,lequochuy-dt127-compliance-test-248c61bce4,stage3-test-248c61bce4,37626,21,True

@@ -1,0 +1,4 @@
+strategy,bucket,prefix,object_version_bytes,object_versions,delete_markers,observed_utc
+full,lequochuy-dt127-full,stage3-test-248c61bce4/,65409,27,9,2026-12-08T06:25:14.093633+00:00
+incremental,lequochuy-dt127-incremental,stage3-test-248c61bce4/,38105,24,10,2026-12-08T06:25:14.336748+00:00
+immutable,lequochuy-dt127-compliance-test-248c61bce4,stage3-test-248c61bce4/,37950,23,9,2026-12-08T06:25:14.574991+00:00

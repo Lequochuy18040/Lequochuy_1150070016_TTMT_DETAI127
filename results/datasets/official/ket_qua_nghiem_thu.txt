@@ -1,0 +1,29 @@
+﻿DT127 - NGHIEM THU KET QUA THUC NGHIEM
+Nguon: results/datasets/official/raw.csv; khong chay lai ma tran.
+Ma tran: 135/135 ID duy nhat, 0 thieu, 0 trung, 0 ngoai thiet ke; ID khop cac truong dataset/chien luoc/kich ban/lan lap. Moi nhom co 3 luot; 45 luot/dataset. 135 dong ghi retention_status=valid la gia tri da ghi tai tung luot, khong chung minh bao ve lien tuc giua cac luot.
+
+So luot phuc hoi thanh cong: Full 36/45; Incremental 36/45; Immutable 45/45. 18 luot Full/Incremental S4 khong co snapshot phu hop theo trang thai mo phong; khong gan thoi gian phuc hoi bang 0. Cac luot co snapshot deu ghi 100% tep khop manifest snapshot, khong thieu, thua hay sai checksum. S3 lua chon T1: RPO logic 60 phut va do chinh xac voi T2 la 90%; cac kich ban thanh cong khac RPO 30 phut. S4 Full/Incremental khong co RPO xac dinh.
+
+Trung binh Restore / Verify (giay; chi cac luot co gia tri):
+Dataset 01: Full 50.24 / 7.60; Incremental 45.84 / 6.94; Immutable 51.33 / 6.31.
+Dataset 02: Full 274.60 / 29.27; Incremental 258.13 / 174.50; Immutable 263.71 / 202.47.
+Dataset 03: Full 1014.72 / 875.27; Incremental 540.07 / 796.87; Immutable 602.21 / 850.14.
+Dataset 03 Full co mot luot Restore 6704.15 giay; trung binh nhay voi giu nguyen ngoai le. Khong khang dinh nguyen nhan khi chua co bang chung.
+
+Dung luong repository binh quan (byte, theo so object versions duoc ghi trong tung luot):
+Dataset 01: Full 1724188734; Incremental 646145789; Immutable 646144972.
+Dataset 02: Full 5179550147; Incremental 1936810347; Immutable 1936813297.
+Dataset 03: Full 8627204343; Incremental 3228120364; Immutable 3228124502.
+Trong mau nay Incremental va Immutable tiet kiem xap xi 62.5% so voi Full theo cach do nay; khong phai chi phi tien te, va khong suy ra moi workload deu tuong tu. Full co repository doc lap cho moi phien ban; hai phuong an con lai su dung repository chung va deduplication. Immutable co Object Lock va retention, nhung S4 la mo phong trang thai, khong phai kiem thu pha huy hay tan cong that.
+
+Bang summary_by_dataset_strategy_scenario.csv co trung binh, do lech chuan mau, min, max, n cho tung dataset/chien luoc/kich ban; bao gom RPO, Restore, Verify, dung luong, do chinh xac T2, tinh toan ven snapshot, CPU va RAM. Gia tri thieu de trong; do lech chuan can it nhat 2 gia tri. CPU la gia tri phan tram duoc runner ghi, RAM la peak RSS duoc runner ghi, khong mac dinh la muc su dung cua toan bo he thong. Thoi gian Restore va Verify duoc tach rieng, khong dong nhat Restore voi RTO muc tieu.
+
+RTO muc tieu ban dau chua duoc xac dinh trong du lieu. rto_sensitivity_hypothetical.csv va bieu do la phan tich hau thuc nghiem cac nguong gia dinh 60/180/300 giay, tach Restore va Restore+Verify. Luot khong phuc hoi duoc tinh khong dat nguong; gia tri thieu o luot thanh cong duoc bao la khong biet.
+
+Gian doan bao ve: thoi diem het han som nhat quan sat 17/12/2026 10:48:34 GMT+7; luc kiem tra khoang 19:10 co it nhat mot object version da het han. Khong suy dien tat ca object het han cung luc. Theo nhat ky gia han, 522 object version duoc xac minh sau gia han den 20/12/2026 19:18:19 GMT+7; khong xoa duoc khoang gian doan trong qua khu. Chi tiet: retention_interruption_20261217.txt, retention_inventory_20261217.csv, retention_renewal_20261217.csv va results/logs/retention_renewal_retry_20261217_stdout.log.
+
+Su co da ghi: timeout va lech thoi gian MinIO/Restic ngay 16/12; repository Incremental sau do PASS ngay 17/12. Container MinIO thoat ma 255 ngay 18/12, nguyen nhan goc chua xac dinh. Khoa Restic PID 27692 ton du duoc xu ly bang unlock thong thuong sau khi kiem tra PID/Restic khong con hoat dong; sau do hai repository Incremental/Immutable PASS va thuc nghiem tiep tuc. Khong ket luan repository hu hong tu loi truy cap truoc do.
+
+Gioi han: su co la metadata/fixture an toan, khong phai ransomware that hay mat kho that; ba lan lap la Restore tu snapshot dung chung, khong phai cac lan Backup doc lap. Moi nhom chi co n=3, toc do phu thuoc phan cung/tai nen/cache va cac gian doan. Khong suy dien y nghia thong ke hay bao ve lien tuc. Bao cao nay nghiem thu ma tran va ket qua da luu; khong thay the kiem dinh doc lap tinh hien trang cua toan bo ha tang va tung object version.
+
+Nghiem thu bo sung GĐ11 19/12/2026: catalog 27 snapshot tren 15 repository; truy van Restic snapshots chi doc xac nhan ca 27 ID hien dien. Day khong phai restic check --read-data moi. 30/30 kiem thu unit, negative va integration test_pipeline PASS. Da doi chieu 45 nhom va 270 dong do nhay voi CSV; 11 bieu do duoc xuat lai, font Times New Roman. Chua chay lai demo Restic fixture truc tiep o dot nghiem thu nay; chua kiem dinh doc lap moi object version. Nguyen nhan container thoat 255 chua duoc xac dinh.

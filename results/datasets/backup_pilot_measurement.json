@@ -1,0 +1,13 @@
+{
+  "files": 500,
+  "bytes": 52544654,
+  "copy_seconds": 5.838383800000884,
+  "backup_seconds": 4.655604800005676,
+  "check_seconds": 1.7354245999886189,
+  "restore_seconds": 3.479723600001307,
+  "verify_seconds": 0.3111702000023797,
+  "correct": 500,
+  "repository": "s3:http://127.0.0.1:19000/lequochuy-dt127-full/stage10-pilot-380cb9",
+  "snapshot_id": "6ae52a14f6a9696eb419c779c02463aa72f4e2e5fbde7d8b4899ad8854529d00",
+  "note": "sample copied from dataset_01; test repository without Object Lock; fixture running concurrently; OS cache may affect results"
+}

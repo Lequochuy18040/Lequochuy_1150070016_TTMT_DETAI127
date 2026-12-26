@@ -1,0 +1,24 @@
+{
+  "files": 500,
+  "bytes": 52544654,
+  "runs": 5,
+  "old_seconds": [
+    14.41614699998172,
+    0.44924049999099225,
+    0.4356164000055287,
+    0.4254149000043981,
+    0.43327909999061376
+  ],
+  "new_seconds": [
+    0.22654939998756163,
+    0.21911519998684525,
+    0.21772399998735636,
+    0.2141229000117164,
+    0.21285770001122728
+  ],
+  "old_median_seconds": 0.4356164000055287,
+  "new_median_seconds": 0.21772399998735636,
+  "saving_seconds": 0.21789240001817234,
+  "saving_percent": 50.01932893605634,
+  "note": "Existing isolated pilot, alternating order; OS cache and concurrent backup influence timings; selected and T2 manifest identical."
+}
