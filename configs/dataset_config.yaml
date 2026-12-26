@@ -1,0 +1,7 @@
+seed: 127
+tolerance: 0.02
+formats: {txt: 0.15, csv: 0.15, json: 0.10, docx: 0.15, xlsx: 0.10, pdf: 0.15, jpg: 0.10, png: 0.05, log: 0.05}
+datasets:
+  dataset_01: {count: 10000, bytes: 1000000000}
+  dataset_02: {count: 30000, bytes: 3000000000}
+  dataset_03: {count: 50000, bytes: 5000000000}

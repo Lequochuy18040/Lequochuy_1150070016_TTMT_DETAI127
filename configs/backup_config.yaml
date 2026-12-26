@@ -1,0 +1,11 @@
+restic_executable: tools/restic/restic_0.20.0_windows_amd64.exe
+endpoint: http://127.0.0.1:19000
+buckets:
+  full: lequochuy-dt127-full
+  incremental: lequochuy-dt127-incremental
+  immutable: lequochuy-dt127-immutable
+versions: [T0, T1, T2]
+compliance_test:
+  bucket_prefix: lequochuy-dt127-compliance-test
+  retention_days: 1
+  scope: isolated_small_dataset_only

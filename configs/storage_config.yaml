@@ -1,0 +1,14 @@
+restic:
+  executable: tools/restic/restic_0.20.0_windows_amd64.exe
+  release: 0.20.0
+  archive_sha256: bba9061c3dce081701ab353ec8cb73a78be73b71a538aad560f2d1067602b7fe
+  executable_sha256: 2683eb2b061f11568b9132ac0242f183ba4b3a0ed7630f1186a57e889c82a0e2
+minio:
+  image: dt127-minio:RELEASE.2025-10-15T17-29-55Z
+  data_dir: storage/minio
+  address: 127.0.0.1:19000
+  console_address: 127.0.0.1:19001
+  buckets:
+    full: lequochuy-dt127-full
+    incremental: lequochuy-dt127-incremental
+    immutable: lequochuy-dt127-immutable
